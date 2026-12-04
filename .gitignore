@@ -1,0 +1,21 @@
+# ADNI data and anything derived at participant level must never be committed (ADNI Data Use Agreement)
+config/excluded_runs.txt
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.csv
+*.tsv
+*.pkl
+*.pt
+*.mat
+data/
+outputs/
+genhopf_step*/
+PHASE*_RESULTS*/
+paper_figures/*.png
+# notebooks: commit only with cleared outputs (nbstripout)
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
