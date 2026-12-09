@@ -1,4 +1,10 @@
-# One run id per line, as <subject>_<session> (e.g. XXXSYYYY_init).
-# Copy to config/excluded_runs.txt (not tracked by git).
+# One run id per line, as <subject>_<session> (e.g. XXXSYYYY_init) or <group>_<subject>_<session> (e.g. MCI_XXXSYYYY_init).
+# Lines starting with # are ignored. Copy to config/excluded_runs.txt (not tracked by git).
 # Criterion used in the paper: brain-mask coverage < 50% of the MNI brain mask
 # (one MCI run; see Methods, "Parcellation and quality control").
+#
+# Other lists read the same way (not tracked either):
+#   config/excluded_runs_leida_parcel.txt  parcel-level LEiDA; the paper's parcel-level run also left out a second
+#                                          MCI run that had failed the earlier coverage check (2 runs)
+#   config/sensitivity_runs.txt            step-3 sensitivity analysis (DROP_SENSITIVITY = True): runs with low
+#                                          mean FC and partial coverage
