@@ -1,0 +1,19 @@
+name: genhopf
+channels: [conda-forge, pytorch]
+dependencies:
+  - python=3.11
+  - numpy=2.4
+  - scipy=1.17
+  - pandas=3.0
+  - statsmodels=0.14
+  - scikit-learn=1.8
+  - nibabel=5.4
+  - nilearn=0.13
+  - mne=1.12
+  - matplotlib=3.10
+  - pytorch=2.5
+  - jupyter
+  - nbstripout
+  - pip
+  - pip:
+      - neuroCombat==0.2.12

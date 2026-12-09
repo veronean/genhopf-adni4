@@ -1,0 +1,12 @@
+{
+  "title": "genhopf-adni4: code for 'Resting-state phase-locking dynamics in mild cognitive impairment are reproduced by a fitted, effectively linear whole-brain model'",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Veronese, Andrea", "affiliation": "University of Padua; University of Camerino"},
+    {"name": "Allegra, Michele", "affiliation": "University of Padua"},
+    {"name": "Suweis, Samir", "affiliation": "University of Padua"}
+  ],
+  "license": "MIT",
+  "keywords": ["ADNI", "resting-state fMRI", "LEiDA", "whole-brain model", "Stuart-Landau", "mild cognitive impairment"],
+  "description": "Code for the analyses of the article: C-PAC configuration, voxel-level LEiDA, generalized Stuart-Landau model with closed-form statistics and pipeline kernels, two-stage group fits, simulations, surrogate tests and figures. No ADNI data are included."
+}

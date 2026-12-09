@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "genhopf-adni4: code for 'Resting-state phase-locking dynamics in mild cognitive impairment are reproduced by a fitted, effectively linear whole-brain model'"
+type: software
+authors:
+  - family-names: Veronese
+    given-names: Andrea
+  - family-names: Allegra
+    given-names: Michele
+  - family-names: Suweis
+    given-names: Samir
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-04"
+keywords: [ADNI, resting-state fMRI, LEiDA, whole-brain model, Stuart-Landau, Hopf, mild cognitive impairment]

@@ -1,0 +1,4 @@
+# One run id per line, as <subject>_<session> (e.g. XXXSYYYY_init).
+# Copy to config/excluded_runs.txt (not tracked by git).
+# Criterion used in the paper: brain-mask coverage < 50% of the MNI brain mask
+# (one MCI run; see Methods, "Parcellation and quality control").
