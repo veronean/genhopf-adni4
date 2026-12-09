@@ -17,9 +17,11 @@ CPAC_DIRS = {
 }
 #MODES_PATH = "/home/veronese/Project/colab/ADNI4/CUSTOM_LEIDA/sweep_K8_modes.nii.gz"  # old, unadjusted-clustering K=8
 MODES_PATH = "/home/veronese/Project/colab/ADNI4/CUSTOM_LEIDA/updated_KM2_final/sweep_K8_modes.nii.gz"  # committed: age/sex-adjusted K=8
-#GROUP_MASK_PATH = os.environ.get('FSLDIR', '/data/sw/fsl-6.0.6.4') + '/data/standard/MNI152_T1_2mm_brain_mask.nii.gz'
-GROUP_MASK_PATH = '/home/veronese/Project/colab/ADNI4/cortex_mask_schaefer200.nii.gz'
-OUTPUT_DIR_BASE = "/home/veronese/Project/colab/ADNI4/PHASE2_RESULTS_CORTEX/"
+# The paper's labels (PHASE2_RESULTS_FINAL3) were made with this file; a byte-identical frozen copy is kept as
+# PHASE2_RESULTS_FINAL3/global_regress_joint/adjK8agesex/modes_K8_frozen.nii.gz: point MODES_PATH there to reproduce them.
+GROUP_MASK_PATH = os.environ.get('FSLDIR', '/data/sw/fsl-6.0.6.4') + '/data/standard/MNI152_T1_2mm_brain_mask.nii.gz'
+#GROUP_MASK_PATH = '/home/veronese/Project/colab/ADNI4/cortex_mask_schaefer200.nii.gz'
+OUTPUT_DIR_BASE = "/home/veronese/Project/colab/ADNI4/PHASE2_RESULTS_FINAL3/"
 TR         = 1.5
 BP_HIGH    = 0.10   # Hz
 NORMALIZATION = "zscore"  # or "meancenter"
